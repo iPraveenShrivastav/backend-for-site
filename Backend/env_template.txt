@@ -1,0 +1,37 @@
+# Copy this file to .env and fill in your values
+
+# OpenAI API Configuration (REQUIRED)
+OPENAI_API_KEY=your_openai_api_key
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+
+# Application Settings
+MAX_FILE_SIZE_MB=10
+CHUNK_SIZE=500
+CHUNK_OVERLAP=100
+TOP_K_CHUNKS=3
+
+# Embedding Model (use 'openai' or 'local')
+# 'local' uses sentence-transformers (no API key needed for embeddings)
+# 'openai' uses OpenAI embeddings (requires API key)
+EMBEDDING_MODEL=local
+LOCAL_EMBEDDING_MODEL=all-MiniLM-L6-v2
+
+# LLM Configuration (REQUIRED - needs OpenAI API key)
+LLM_MODEL=gpt-4o-mini
+LLM_TEMPERATURE=0.1
+
+# Vector Store
+VECTOR_DIMENSION=384
+
+# Postgres / Neon (pgvector)
+PG_DSN=postgres://user:password@ep-xxxx.region.aws.neon.tech/neondb
+USE_PGVECTOR=false
+EMBEDDING_DIMENSION=384
+
+# Auth (JWT)
+JWT_SECRET=change_me
+JWT_EXPIRES_MINUTES=60
+
